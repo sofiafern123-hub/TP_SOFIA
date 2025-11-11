@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tabla de Operaciones</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Operaciones Matemáticas</h1>
+  <table>
+    <thead>
+      <tr>
+        <th class="encabezado">OPERACIÓN</th>
+        <th class="encabezado">DESCRIPCIÓN</th>
+        <th class="encabezado">BOTONES</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Suma</td>
+        <td>Suma los 2 números ingresados</td>
+        <td><button onclick="calcular('suma')">CALCULAR</button></td>
+      </tr>
+      <tr>
+        <td>División</td>
+        <td>Divide el 1ro número con el 2do ingresado</td>
+        <td><button onclick="calcular('division')">CALCULAR</button></td>
+      </tr>
+      <tr>
+        <td>Promedio</td>
+        <td>Promediar los 2 números ingresados</td>
+        <td><button onclick="calcular('promedio')">CALCULAR</button></td>
+      </tr>
+      <tr>
+        <td colspan="3">Al presionar el botón debe salir el mensaje script para ingresar los valores y calcular.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="botones">
+    <a href="index.html" class="boton">Inicio</a>
+    <a href="galeria.html" class="boton">Ir a Galería</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
